@@ -1,0 +1,32 @@
+/* admin-map-patch.css */
+/* 앱(style.css)이 관리자 레이아웃을 덮는 것 방지 */
+
+/* 1) 관리자 content-area가 앱처럼 flex/scroll 되는 거 원복 */
+body.admin-layout .main-content .content-area{
+  display: block !important;
+  flex: initial !important;
+  overflow: visible !important;
+  padding-bottom: 0 !important;
+}
+
+/* 2) 앱 쪽 .btn/.card가 관리자 버튼/카드 느낌 바꾸는 거 방지(필요한 것만) */
+body.admin-layout .main-content .btn{
+  padding: 0.65rem 1.75rem !important;
+  border-radius: 10px !important;
+  font-size: 0.95rem !important;
+}
+
+/* 3) sidebar 메뉴 “박스 늘어남/튀어나옴” 방지 */
+body.admin-layout .sidebar .sidebar-menu-link{
+  display: flex !important;
+  align-items: center !important;
+  padding: 0.85rem 1rem !important;
+  line-height: 1.2 !important;
+  transform: none !important;
+  height: auto !important;
+  text-decoration: none !important;
+}
+
+body.admin-layout .sidebar .sidebar-menu-item{
+  margin: 0.25rem 0.75rem !important;
+}
