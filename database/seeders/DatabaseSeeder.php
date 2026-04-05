@@ -23,6 +23,9 @@ class DatabaseSeeder extends Seeder
             BuildingSeeder::class,
             CategorySeeder::class,
             StoreSeeder::class,
+            IngredientSeeder::class,
+            IngredientProductSeeder::class,
+            StampEventSeeder::class,
         ]);
     }
 }
